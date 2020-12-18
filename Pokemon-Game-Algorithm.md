@@ -41,7 +41,48 @@ Fill the 2d matrix with 0's to create a n*n squared matrix, when n = max(number_
 | **5**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **6**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-##Step 4 
-In this step, we preformed the Hungarian Algorithm, which is an algorithm invented by [Harold Kuhn](https://en.wikipedia.org/wiki/Hungarian_algorithm)
-In this step, we used the Hungarian Algorithm implementation of [https://github.com/aalmi ](https://github.com/aalmi ).
-The 
+## Step 4 
+In this step, we used [https://github.com/aalmi ](https://github.com/aalmi ) implementation of the Hungarian Algorithm, which is an algorithm invented by [Harold Kuhn](https://en.wikipedia.org/wiki/Hungarian_algorithm) which is used on a squared n*n matrix to find the cells which create the combination with the smallest sum of cells values, but in a way such as there are no 2 cells in the selection which have the same row or columns. For further explanation about this algorithm please view the dedicated wiki page for it.
+
+for example, in the following matrix: 
+|  | 0| 1| 2| 3| 4| 5| 6|
+|:-|:-|:-|:-|:-|:-|:-|:-|
+| **0**| 2.3 | 7.8 | 8.1 | 3.7 | 1.4 | 2.7 | 11.2 |
+| **1**| 3.4 | 2.4 | 6.3 | 2.4 | 0.3 | 5.1 | 1.7 |
+| **2**| 9.1 | 3.4 | 2.2 | 0.7 | 0.4 | 4.4 | 2.1 |
+| **3**| 0.6 | 5.2 | 5.7 | 3.0 | 7.2 | 6.3 | 3.8 |
+| **4**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **5**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **6**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+The Hungarian Algorithm will return the following cells:
+|  | 0| 1| 2| 3| 4| 5| 6|
+|:-|:-|:-|:-|:-|:-|:-|:-|
+| **0**| 2.3 | 7.8 | 8.1 | 3.7 | 1.4 | **<2.7>**| 11.2 |
+| **1**| 3.4 | 2.4 | 6.3 | 2.4 | **<0.3>**| 5.1 | 1.7 |
+| **2**| 9.1 | 3.4 | 2.2 | **<0.7>** | 0.4 | 4.4 | 2.1 |
+| **3**| **<0.6>**| 5.2 | 5.7 | 3.0 | 7.2 | 6.3 | 3.8 |
+| **4**| 0 | **<0>**| 0 | 0 | 0 | 0 | 0 |
+| **5**| 0 | 0 | **<0>** | 0 | 0 | 0 | 0 |
+| **6**| 0 | 0 | 0 | 0 | 0 | 0 | **<0>**|
+
+## Step 5
+Now, we've got the combination of paths that will get all of our agents to the pokemons in such a way that will be the shortest way, when taking into considerations all the agents and pokemons in the graph and their locations. Now, all that is left is to move agent[i] in the direction towards pokemon[j] and ignore all the cells we padded with 0's, for example:
+In the following matrix:
+|  | 0| 1| 2| 3| 4| 5| 6|
+|:-|:-|:-|:-|:-|:-|:-|:-|
+| **0**| 2.3 | 7.8 | 8.1 | 3.7 | 1.4 | **<2.7>**| 11.2 |
+| **1**| 3.4 | 2.4 | 6.3 | 2.4 | **<0.3>**| 5.1 | 1.7 |
+| **2**| 9.1 | 3.4 | 2.2 | **<0.7>** | 0.4 | 4.4 | 2.1 |
+| **3**| **<0.6>**| 5.2 | 5.7 | 3.0 | 7.2 | 6.3 | 3.8 |
+| **4**| 0 | **<0>**| 0 | 0 | 0 | 0 | 0 |
+| **5**| 0 | 0 | **<0>** | 0 | 0 | 0 | 0 |
+| **6**| 0 | 0 | 0 | 0 | 0 | 0 | **<0>**|
+
+The following actions will be taken: 
+- **agents_list.get(0).send_To_Pokemon(pokemons_list.get(5))** 
+- **agents_list.get(1).send_To_Pokemon(pokemons_list.get(4))**
+- **agents_list.get(2).send_To_Pokemon(pokemons_list.get(3))**
+- **agents_list.get(3).send_To_Pokemon(pokemons_list.get(0))** 
+
+**_Ignore the assign of rows 4-6 - those are not real agents_** 
