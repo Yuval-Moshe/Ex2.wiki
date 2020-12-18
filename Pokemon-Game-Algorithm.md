@@ -94,4 +94,4 @@ The following actions will be taken:
 
 
 # Resource List:
-- [https://github.com/aalmi/HungarianAlgorithm](The Hungarian Algorithm Implementation We Used)
+- [The Hungarian Algorithm Implementation We Used](https://github.com/aalmi/HungarianAlgorithm)
