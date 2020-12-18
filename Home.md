@@ -1,6 +1,7 @@
 This project is divide into to main sections:
 - Weighted & Directed Graph Implementation 
 - Pokemon Game Algorithm and Implementation 
+
 Please view the following quick navigation toolbars to explore more on each of those sections.
 
 ## Weighted & Directed Graph Implementation
