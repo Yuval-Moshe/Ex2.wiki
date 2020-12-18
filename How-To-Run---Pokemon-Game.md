@@ -11,11 +11,12 @@ In order to run the pokemon game, please follow the following steps:
 7. The project is now copied to your local directory and now you can view and use the project files.<br/>
 
 Now when the First Step is done, choose now of the following ways to activate the pokemon game and run it using our algorithm 
-#Run from cmd
+
+# Run from cmd
 - Head to the directory which on it you cloned the files project and open the cmd (command line) 
 - in the cmd type: "java -jar Ex2.jar your_id scenario_num"
 
-#Run from GUI
+# Run from GUI
 - Head to the directory which on it you cloned the files project and run the Ex2.jar file
 - In the first pop up screen type your id
 - In the second pop up screen type the chosen scenario num 
