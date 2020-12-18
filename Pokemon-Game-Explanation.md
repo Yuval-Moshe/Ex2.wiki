@@ -1,6 +1,6 @@
 # Pokemon Game Explanation
 
-![Pokemons Runing](https://cdn.vox-cdn.com/thumbor/zsHu5NeAKHk5Hnm_hiZ-NA-zLgg=/0x0:1517x856/1400x1050/filters:focal(638x307:880x549):format(png)/cdn.vox-cdn.com/uploads/chorus_image/image/55996755/Screen_Shot_2017_08_01_at_12.54.42_PM.0.png)
+![Pokemons Runing](https://i1.wp.com/nintendosoup.com/wp-content/uploads/2020/01/video-pikachu-running-for-pokemon-run-thailand-_iqwsc6CiQ.jpg)
 
 ## Charecters
 - Pokeomns 
