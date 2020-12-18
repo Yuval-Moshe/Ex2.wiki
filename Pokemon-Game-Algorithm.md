@@ -95,5 +95,5 @@ The following actions will be taken:
 
 # Resource List:
 - [The Hungarian Algorithm Implementation We Used](https://github.com/aalmi/HungarianAlgorithm)
-- [The Hungarian Algorithm Steps - Exlanation](https://www.geeksforgeeks.org/hungarian-algorithm-assignment-problem-set-1-introduction/)
+- [The Hungarian Algorithm Steps - Explanation](https://www.geeksforgeeks.org/hungarian-algorithm-assignment-problem-set-1-introduction/)
 - [The Hungarian Algorithm - Visualizer](http://www.hungarianalgorithm.com/solve.php)
