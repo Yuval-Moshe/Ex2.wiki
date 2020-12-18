@@ -1,5 +1,7 @@
 # Pokemon Game Explanation
 
+![Pokemons Runing](https://i.pinimg.com/originals/90/00/d6/9000d6d4e78b533c07a23ef125977802.gif)
+
 ## Charecters
 - Pokeomns 
 - Agents
