@@ -7,7 +7,7 @@ Please view the following quick navigation toolbars to explore more on each of t
 ## Weighted & Directed Graph Implementation
 - [How To Run - Weighted & Directed Graph](https://github.com/Yuval-Moshe/Ex2/wiki/How-To-Run---Weighted-&-Directed-Graph)
 - [Weighted & Directed Graph - Explanation ](https://github.com/Yuval-Moshe/Ex2/wiki/Weighted-&-Directed-Graph-Explanation)
-- [Weighted & Directed Graph - Supported Functions](https://github.com/Yuval-Moshe/EX1/wiki/Supported-Functions)
+- [Supported Functions](https://github.com/Yuval-Moshe/EX1/wiki/Supported-Functions)
 
 ## Pokemon Game Algorithm and Implementation 
 - [How To Run - Pokemon Game](https://github.com/Yuval-Moshe/EX2/wiki/How-To-Run-The-Project)
