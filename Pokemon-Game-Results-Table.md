@@ -1,3 +1,5 @@
+# Pokemon Game Results Table
+
 | Level  | Moves         | Score |
 | -------|:-------------:| -----:|
 | 0      | 258           | 147   |
