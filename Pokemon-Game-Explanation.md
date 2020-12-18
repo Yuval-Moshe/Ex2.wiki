@@ -1,6 +1,6 @@
 # Pokemon Game Explanation
 
-![Pokemons Runing](https://i.pinimg.com/originals/90/00/d6/9000d6d4e78b533c07a23ef125977802.gif)
+![Pokemons Runing](https://cdn.vox-cdn.com/thumbor/zsHu5NeAKHk5Hnm_hiZ-NA-zLgg=/0x0:1517x856/1400x1050/filters:focal(638x307:880x549):format(png)/cdn.vox-cdn.com/uploads/chorus_image/image/55996755/Screen_Shot_2017_08_01_at_12.54.42_PM.0.png)
 
 ## Charecters
 - Pokeomns 
