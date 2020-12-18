@@ -14,4 +14,3 @@ Please view the following quick navigation toolbars to explore more on each of t
 - [Pokemon Game Explanation ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
 - [Pokemon Game Algorithm ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
 - [Hungarian Algorithm ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
-- [Supported Functions](https://github.com/Yuval-Moshe/EX1/wiki/Supported-Functions)
