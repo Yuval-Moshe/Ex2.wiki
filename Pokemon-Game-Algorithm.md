@@ -14,6 +14,10 @@ build a 2d matrix, where the num of rows equals to the number of agents and the 
 for each cell [i][j] in the matrix, let the value of the cell to be the distance of the shortest path between agent i (i = index in the list of all the agents) and pokemon j (j = index in the list of all the pokemons), for example:
 - **Note:** SPD[i][j] = shortestPathDist(agents_list.get(i), pokemons_list.get(j))
 
+
+## Resource list:
+- 
+
 |  | 0| 1| 2| 3| 4| 5| 6|
 |:-|:-|:-|:-|:-|:-|:-|:-|
 | **0**|_SPD[0][0]_|_SPD[0][1]_|_SPD[0][2]_|_SPD[0][3]_|_SPD[0][4]_|_SPD[0][5]_|_SPD[0][6]_|
@@ -85,4 +89,9 @@ The following actions will be taken:
 - **agents_list.get(2).send_To_Pokemon(pokemons_list.get(3))**
 - **agents_list.get(3).send_To_Pokemon(pokemons_list.get(0))** 
 
-**_Ignore the assign of rows 4-6 - those are not real agents_** 
+**_Ignore the assignment of rows 4-6 - those are not real agents_** 
+
+
+
+# Resource List:
+- [https://github.com/aalmi/HungarianAlgorithm](The Hungarian Algorithm Implementation We Used)
