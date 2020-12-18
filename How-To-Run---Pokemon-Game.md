@@ -15,8 +15,11 @@ Now when the First Step is done, choose now of the following ways to activate th
 ## Run from cmd
 - Head to the directory which on it you cloned the files project and open the cmd (command line) 
 - in the cmd type: "java -jar Ex2.jar your_id scenario_num"
+The project is now running with your id assigned to it and on the scenario you chose.
 
 ## Run from GUI
 - Head to the directory which on it you cloned the files project and run the Ex2.jar file
 - In the first pop up screen type your id
 - In the second pop up screen type the chosen scenario num 
+The project is now running with your id assigned to it and on the scenario you chose.
+
