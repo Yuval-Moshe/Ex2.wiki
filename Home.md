@@ -12,5 +12,5 @@ Please view the following quick navigation toolbars to explore more on each of t
 ## Pokemon Game Algorithm and Implementation 
 - [How To Run - Pokemon Game](https://github.com/Yuval-Moshe/EX2/wiki/How-To-Run-The-Project)
 - [Pokemon Game Explanation ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
-- [Pokemon Game Results Table ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
+- [Pokemon Game Results Table ](https://github.com/Yuval-Moshe/Ex2/wiki/Pokemon-Game-Results-Table)
 
