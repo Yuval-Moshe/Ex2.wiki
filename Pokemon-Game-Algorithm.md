@@ -46,7 +46,7 @@ Fill the 2d matrix with 0's to create a n*n squared matrix, when n = max(number_
 | **6**| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Step 4 
-In this step, we used [https://github.com/aalmi ](https://github.com/aalmi ) implementation of the Hungarian Algorithm, which is an algorithm invented by [Harold Kuhn](https://en.wikipedia.org/wiki/Hungarian_algorithm) which is used on a squared n*n matrix to find the cells which create the combination with the smallest sum of cells values, but in a way such as there are no 2 cells in the selection which have the same row or columns. For further explanation about this algorithm please view the dedicated wiki page for it.
+In this step, we used [https://github.com/aalmi ](https://github.com/aalmi ) implementation of the Hungarian Algorithm, which is an algorithm invented by [Harold Kuhn](https://en.wikipedia.org/wiki/Hungarian_algorithm) which is used on a squared n*n matrix to find the cells which create the combination with the smallest sum of cells values, but in a way such as there are no 2 cells in the selection which have the same row or columns. For further explanation about this algorithm please view the attached resources. 
 
 for example, in the following matrix: 
 |  | 0| 1| 2| 3| 4| 5| 6|
@@ -95,3 +95,5 @@ The following actions will be taken:
 
 # Resource List:
 - [The Hungarian Algorithm Implementation We Used](https://github.com/aalmi/HungarianAlgorithm)
+- [The Hungarian Algorithm Steps - Exlanation](https://www.geeksforgeeks.org/hungarian-algorithm-assignment-problem-set-1-introduction/)
+- [The Hungarian Algorithm - Visualizer](http://www.hungarianalgorithm.com/solve.php)
