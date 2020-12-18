@@ -10,7 +10,7 @@ Please view the following quick navigation toolbars to explore more on each of t
 - [Supported Functions](https://github.com/Yuval-Moshe/EX1/wiki/Supported-Functions)
 
 ## Pokemon Game Algorithm and Implementation 
-- [How To Run - Pokemon Game](https://github.com/Yuval-Moshe/EX2/wiki/How-To-Run-The-Project)
-- [Pokemon Game Explanation ](https://github.com/Yuval-Moshe/EX2/wiki/Weighted-&-Directed-Graph-Explanation)
+- [How To Run - Pokemon Game](https://github.com/Yuval-Moshe/Ex2/wiki/How-To-Run---Pokemon-Game)
+- [Pokemon Game Explanation ](https://github.com/Yuval-Moshe/Ex2/wiki/Pokemon-Game-Explanation)
 - [Pokemon Game Results Table ](https://github.com/Yuval-Moshe/Ex2/wiki/Pokemon-Game-Results-Table)
 
