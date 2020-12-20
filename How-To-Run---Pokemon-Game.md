@@ -19,7 +19,11 @@ The project is now running with your id assigned to it and on the scenario you c
 
 ## Run from GUI
 - Head to the directory which on it you cloned the files project and run the Ex2.jar file
-- In the first pop up screen type your id
-- In the second pop up screen type the chosen scenario num 
+- In the first pop up screen type your id - <br/>
+![Pokemons Runing](https://github.com/Yuval-Moshe/Ex2/blob/main/data/login_window_id.png)
+
+- In the second pop up screen type the chosen scenario num - <br/>
+![Pokemons Runing](https://github.com/Yuval-Moshe/Ex2/blob/main/data/login_window_level.png)
+
 The project is now running with your id assigned to it and on the scenario you chose.
 
